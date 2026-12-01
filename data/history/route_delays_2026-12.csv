@@ -1,0 +1,6 @@
+snapshot_ts,route_id,n_trips_observed,n_stop_updates,n_skipped,avg_delay_s,max_delay_s
+1796096000,25,1,23,0,0.0,0
+1796096000,7,1,24,0,0.0,0
+1796096000,T1,3,72,0,0.0,0
+1796096000,T2,4,72,0,4.6,60
+1796096000,T3,3,42,0,0.0,0
